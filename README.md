@@ -19,6 +19,10 @@ I am a Data Analyst focused on turning raw business data into clear, actionable 
    * **Tools:** PostgreSQL (CTEs, Window Functions), Python
    * **Impact:** Analyzed subscription behavior and cohort retention to isolate high-risk customer segments and quantify monthly recurring revenue (MRR) at risk.
 
+ 4. **[Automated Financial Statement & Budget Variance Reconciliation](https://github.com/zupiaannisa-cmyk/automated-financial-variance-reconciliation)**
+   * **Tools:** Python (Pandas, Matplotlib), Financial Audit Logic, Claude Desktop MCP Workflow
+   * **Impact:** Built an automated month-end reconciliation pipeline that detects duplicate vendor invoices, flags >10% departmental budget overruns, and integrates with AI workflows for automated CFO variance reporting.
+
 ---
 
 ### 🛠️ Technical Skills
